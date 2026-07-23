@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 
-function GameContainer({ setScore, gameList }) {
+function GameContainer({ score, highScore, setScore, setHighScore, gameList }) {
   const [picked, setPicked] = useState([]);
   const [shuffled, setShuffled] = useState([]);
 
@@ -19,7 +19,11 @@ function GameContainer({ setScore, gameList }) {
       setPicked([]);
     } else {
       setPicked((prev) => [...prev, name]);
-      setScore((prev) => prev + 1);
+      setScore((prev) => {
+        const newScore = prev + 1;
+        if (newScore > highScore) setHighScore(newScore);
+        return newScore;
+      });
     }
 
     shuffleCards();

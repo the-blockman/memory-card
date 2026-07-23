@@ -5,6 +5,7 @@ import ScoreDisplay from "./components/ScoreDisplay";
 
 function App() {
   const [score, setScore] = useState(0);
+  const [highScore, setHighScore] = useState(0);
   const [pokemonList, setPokemonList] = useState([]);
 
   useEffect(() => {
@@ -31,8 +32,14 @@ function App() {
 
   return (
     <>
-      <ScoreDisplay score={score} />
-      <GameContainer setScore={setScore} gameList={pokemonList} />
+      <ScoreDisplay score={score} highScore={highScore} />
+      <GameContainer
+        score={score}
+        highScore={highScore}
+        setScore={setScore}
+        setHighScore={setHighScore}
+        gameList={pokemonList}
+      />
     </>
   );
 }
