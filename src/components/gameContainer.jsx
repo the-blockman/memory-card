@@ -1,17 +1,18 @@
 import { useState, useEffect } from "react";
 
-function GameContainer({ score, highScore, setScore, setHighScore, gameList }) {
+function GameContainer({ highScore, setScore, setHighScore, gameList }) {
   const [picked, setPicked] = useState([]);
   const [shuffled, setShuffled] = useState([]);
 
   function shuffleCards() {
     const shuffledArray = [...gameList].sort(() => Math.random() - 0.5);
     setShuffled(shuffledArray);
+    console.log(shuffledArray);
   }
 
   useEffect(() => {
     shuffleCards();
-  }, []);
+  }, [gameList]);
 
   function handleClickedCard(name) {
     if (picked.includes(name)) {

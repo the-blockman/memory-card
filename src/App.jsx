@@ -34,7 +34,6 @@ function App() {
     <>
       <ScoreDisplay score={score} highScore={highScore} />
       <GameContainer
-        score={score}
         highScore={highScore}
         setScore={setScore}
         setHighScore={setHighScore}
