@@ -31,20 +31,22 @@ function GameContainer({ highScore, setScore, setHighScore, gameList }) {
   }
 
   return (
-    <>
+    <div className="container">
       {shuffled.map((item) => {
         return (
-          <img
+          <div
+            className="card"
             key={item.id}
             onClick={() => {
               handleClickedCard(item.name);
             }}
-            alt={item.name}
-            src={item.image}
-          ></img>
+          >
+            <img alt={item.name} src={item.image}></img>
+            <p>{item.name}</p>
+          </div>
         );
       })}
-    </>
+    </div>
   );
 }
 

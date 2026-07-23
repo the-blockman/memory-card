@@ -32,7 +32,17 @@ function App() {
 
   return (
     <>
-      <ScoreDisplay score={score} highScore={highScore} />
+      <header>
+        <div>
+          <h1>Pokemon Memory Match</h1>
+          <p>
+            Click a card, but don't click the same one twice! Score points and
+            beat your best.
+          </p>
+        </div>
+        <ScoreDisplay score={score} highScore={highScore} />
+      </header>
+
       <GameContainer
         highScore={highScore}
         setScore={setScore}
