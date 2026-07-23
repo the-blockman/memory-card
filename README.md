@@ -2,7 +2,7 @@
 
 A memory card game built with React as part of [The Odin Project](https://www.theodinproject.com/lessons/node-path-react-new-memory-card) curriculum. Click a card, but don't click the same one twice — score points and try to beat your best!
 
-**[Play it live](https://the-blockman.github.io/memory-card/)**
+**[Play it live](https://memory-game-poke.netlify.app/)**
 
 ## How to Play
 
@@ -38,7 +38,7 @@ npm run dev
 
 ## Deployment
 
-Deployed with [GitHub Pages](https://pages.github.com/).
+Deployed with [Netlify](https://www.netlify.com/).
 
 ## What I Learned
 
